@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nasrin Sultana Ripty | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8fc;
+    color: #263746;
+    line-height: 1.7;
+}
+
+header {
+    background: #102f43;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #8bd3ff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 7px 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8bd3ff;
+}
+
+/* HOME SECTION */
+
+.hero {
+    background: linear-gradient(120deg, #102f43, #176b87);
+    color: white;
+    min-height: 530px;
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    flex-wrap: wrap;
+}
+
+.profile-image {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #8bd3ff;
+    background: white;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.hero-content h3 {
+    color: #8bd3ff;
+    font-size: 20px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.hero-content p {
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8bd3ff;
+    color: #102f43;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 22px;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #102f43;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #dce6ee;
+    text-align: center;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px #dce6ee;
+    border-top: 4px solid #1685ad;
+}
+
+.card h3 {
+    color: #176b87;
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.skill {
+    background: #dcefff;
+    color: #102f43;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* ROADMAP */
+
+.roadmap {
+    max-width: 800px;
+    margin: auto;
+}
+
+.roadmap-item {
+    background: white;
+    padding: 22px;
+    margin: 17px 0;
+    border-left: 5px solid #1685ad;
+    border-radius: 8px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #102f43;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: #8bd3ff;
+}
+
+.contact p {
+    margin: 8px 0;
+}
+
+.contact a {
+    color: #8bd3ff;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #081e2c;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 55px 6%;
+        gap: 30px;
+    }
+
+    .profile-image {
+        width: 210px;
+        height: 210px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="logo">Nasrin's Portfolio</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <div>
+        <img src="profile.jpg"
+             alt="Nasrin Sultana Ripty"
+             class="profile-image">
+    </div>
+
+    <div class="hero-content">
+        <h3>WELCOME TO MY PORTFOLIO</h3>
+
+        <h1>Hi, I'm Nasrin Sultana Ripty</h1>
+
+        <h3>Aspiring Software Developer</h3>
+
+        <p>
+            I am a Computing and Information System student
+            at Daffodil International University.
+            I am passionate about programming, technology,
+            problem-solving and software development.
+        </p>
+
+        <a href="#about" class="btn">
+            Explore My Portfolio
+        </a>
+    </div>
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-box">
+
+        <h3>Nasrin Sultana Ripty</h3>
+
+        <p>
+            I am a student of the Department of Computing
+            and Information System at Daffodil
+            International University.
+        </p>
+
+        <p>
+            I am passionate about learning programming
+            and developing useful software applications.
+            I enjoy exploring new technologies and
+            improving my technical knowledge.
+        </p>
+
+        <p>
+            My goal is to become a skilled Software Developer
+            and contribute to meaningful technology solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2 class="section-title">Educational Background</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>University</h3>
+            <p>Daffodil International University</p>
+            <p>Computing and Information System (CIS)</p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary Education</h3>
+            <p>Kushtia Government College</p>
+            <p>HSC</p>
+        </div>
+
+        <div class="card">
+            <h3>Previous Education</h3>
+            <p>Border Guard Public School & College</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <p style="text-align:center; margin-bottom:25px;">
+        My current technical skills and learning areas.
+    </p>
+
+    <div class="skills">
+
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Machine Learning Project</h3>
+
+            <p>
+                An academic project focused on exploring
+                machine learning concepts and their
+                practical applications.
+            </p>
+
+            <p><b>Category:</b> Machine Learning</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CAREER ROADMAP -->
+
+<section id="roadmap">
+
+    <h2 class="section-title">My Career Roadmap</h2>
+
+    <div class="roadmap">
+
+        <div class="roadmap-item">
+            <h3>01. Programming Fundamentals</h3>
+            <p>
+                Strengthen Java programming,
+                logical thinking and problem-solving skills.
+            </p>
+        </div>
+
+        <div class="roadmap-item">
+            <h3>02. Web Development</h3>
+            <p>
+                Improve HTML and CSS knowledge
+                and learn modern web technologies.
+            </p>
+        </div>
+
+        <div class="roadmap-item">
+            <h3>03. Practical Projects</h3>
+            <p>
+                Build real-world projects and
+                gain practical development experience.
+            </p>
+        </div>
+
+        <div class="roadmap-item">
+            <h3>04. Career Goal</h3>
+            <p>
+                Become a professional Software Developer
+                and contribute to innovative software solutions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+    <h2 class="section-title">Research & Interests</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Software Development</h3>
+            <p>
+                Interested in designing and developing
+                useful software applications.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>
+                Interested in creating modern,
+                responsive and user-friendly websites.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Problem Solving</h3>
+            <p>
+                Interested in improving logical thinking
+                and solving programming challenges.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p><b>Name:</b> Nasrin Sultana Ripty</p>
+
+    <p><b>Location:</b> Dhaka, Bangladesh</p>
+
+    <p>
+        <b>Email:</b>
+        <a href="mailto:nasrin242-16-083@diu.edu.bd">
+        nasrin242-16-083@diu.edu.bd</a>
+    </p>
+
+    <p><b>Career Goal:</b> Software Developer</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © 2026 Nasrin Sultana Ripty |
+        Personal Portfolio
+    </p>
+</footer>
+
+</body>
+</html>
